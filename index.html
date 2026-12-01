@@ -4,7 +4,6 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>¡Felices 17, Isis Alondra!</title>
-  <!-- Vista previa al compartir por WhatsApp -->
   <meta property="og:title" content="💌 Una carta especial para Isis Alondra" />
   <meta property="og:description" content="Toca aquí para abrir tu sorpresa de cumpleaños ✨🎂" />
   <link href="https://googleapis.com" rel="stylesheet">
@@ -21,262 +20,79 @@
       padding: 20px;
       color: #4a3b3b;
     }
-
-    /* Pantalla inicial: Sobre cerrado */
-    #envelope-screen {
-      text-align: center;
-      cursor: pointer;
-      transition: transform 0.4s ease, opacity 0.5s ease;
-      z-index: 10;
-    }
-    #envelope-screen:hover { transform: scale(1.04); }
+    #envelope-screen { text-align: center; cursor: pointer; z-index: 10; transition: transform 0.3s; }
+    #envelope-screen:hover { transform: scale(1.03); }
     .envelope-box {
-      background: #fff;
-      width: 310px;
-      padding: 35px 25px;
-      border-radius: 20px;
-      box-shadow: 0 15px 35px rgba(183, 132, 132, 0.25);
-      border: 2px solid #f4d6d6;
-      position: relative;
+      background: #fff; width: 310px; padding: 35px 25px; border-radius: 20px;
+      box-shadow: 0 15px 35px rgba(183, 132, 132, 0.25); border: 2px solid #f4d6d6;
     }
     .seal {
-      width: 65px;
-      height: 65px;
-      background: linear-gradient(135deg, #d4af37, #f3d06b);
-      border-radius: 50%;
-      margin: 0 auto 18px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 28px;
-      color: white;
-      box-shadow: 0 4px 12px rgba(212, 175, 55, 0.4);
-      animation: pulse 1.8s infinite;
+      width: 65px; height: 65px; background: linear-gradient(135deg, #d4af37, #f3d06b);
+      border-radius: 50%; margin: 0 auto 18px; display: flex; align-items: center;
+      justify-content: center; font-size: 28px; animation: pulse 1.8s infinite;
     }
-    @keyframes pulse {
-      0%, 100% { transform: scale(1); }
-      50% { transform: scale(1.1); }
-    }
-    .envelope-box h2 {
-      font-family: 'Great Vibes', cursive;
-      font-size: 2.2rem;
-      color: #b56576;
-      margin-bottom: 8px;
-    }
-    .envelope-box p {
-      font-size: 0.92rem;
-      color: #6d5959;
-      margin-bottom: 18px;
-    }
+    @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+    .envelope-box h2 { font-family: 'Great Vibes', cursive; font-size: 2.3rem; color: #b56576; margin-bottom: 8px; }
+    .envelope-box p { font-size: 0.92rem; color: #6d5959; margin-bottom: 18px; }
     .open-btn {
-      background: linear-gradient(135deg, #b56576, #e56b6f);
-      color: #fff;
-      border: none;
-      padding: 10px 24px;
-      border-radius: 25px;
-      font-size: 0.95rem;
-      font-weight: 600;
-      cursor: pointer;
-      box-shadow: 0 5px 15px rgba(229, 107, 111, 0.35);
+      background: linear-gradient(135deg, #b56576, #e56b6f); color: #fff; border: none;
+      padding: 10px 24px; border-radius: 25px; font-size: 0.95rem; font-weight: 600; cursor: pointer;
     }
-
-    /* Carta desplegada */
     #card-screen {
-      display: none;
-      max-width: 480px;
-      width: 100%;
-      background: rgba(255, 255, 255, 0.95);
-      border-radius: 24px;
-      padding: 35px 25px;
-      text-align: center;
-      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.1);
-      border: 2px solid #f7e1d7;
-      position: relative;
-      z-index: 5;
-      animation: fadeUp 0.9s ease forwards;
+      display: none; max-width: 480px; width: 100%; background: rgba(255, 255, 255, 0.95);
+      border-radius: 24px; padding: 35px 25px; text-align: center;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.1); border: 2px solid #f7e1d7;
+      position: relative; z-index: 5; animation: fadeUp 0.8s ease forwards;
     }
-    @keyframes fadeUp {
-      from { opacity: 0; transform: translateY(30px) scale(0.95); }
-      to { opacity: 1; transform: translateY(0) scale(1); }
-    }
-
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(25px); } to { opacity: 1; transform: translateY(0); } }
     .badge-17 {
-      display: inline-block;
-      background: linear-gradient(135deg, #d4af37, #f1c40f);
-      color: #fff;
-      font-weight: 600;
-      padding: 5px 18px;
-      border-radius: 20px;
-      font-size: 0.9rem;
-      letter-spacing: 1px;
-      margin-bottom: 10px;
-      box-shadow: 0 4px 10px rgba(212, 175, 55, 0.3);
+      display: inline-block; background: linear-gradient(135deg, #d4af37, #f1c40f);
+      color: #fff; font-weight: 600; padding: 5px 18px; border-radius: 20px; font-size: 0.9rem; margin-bottom: 10px;
     }
-    h1 {
-      font-family: 'Great Vibes', cursive;
-      font-size: 2.9rem;
-      color: #b56576;
-      line-height: 1.15;
-      margin-bottom: 15px;
-    }
-
-    /* Pastel animado con velas */
-    .cake-container {
-      margin: 20px auto 25px;
-      position: relative;
-      width: 160px;
-      height: 130px;
-    }
-    .plate {
-      width: 160px;
-      height: 12px;
-      background: #e0e0e0;
-      border-radius: 10px;
-      position: absolute;
-      bottom: 0;
-    }
-    .layer-bottom {
-      width: 130px;
-      height: 42px;
-      background: #f4a261;
-      border-radius: 10px 10px 4px 4px;
-      position: absolute;
-      bottom: 12px;
-      left: 15px;
-    }
-    .layer-top {
-      width: 100px;
-      height: 36px;
-      background: #f28482;
-      border-radius: 10px 10px 0 0;
-      position: absolute;
-      bottom: 54px;
-      left: 30px;
-    }
-    .icing {
-      width: 104px;
-      height: 14px;
-      background: #fff;
-      border-radius: 10px;
-      position: absolute;
-      bottom: 78px;
-      left: 28px;
-    }
-    .candles {
-      position: absolute;
-      bottom: 90px;
-      left: 50%;
-      transform: translateX(-50%);
-      display: flex;
-      gap: 14px;
-    }
-    .candle {
-      width: 8px;
-      height: 26px;
-      background: repeating-linear-gradient(45deg, #fff, #fff 4px, #d4af37 4px, #d4af37 8px);
-      border-radius: 3px;
-      position: relative;
-    }
+    h1 { font-family: 'Great Vibes', cursive; font-size: 2.9rem; color: #b56576; line-height: 1.15; margin-bottom: 15px; }
+    .cake-container { margin: 20px auto 25px; position: relative; width: 160px; height: 130px; }
+    .plate { width: 160px; height: 12px; background: #e0e0e0; border-radius: 10px; position: absolute; bottom: 0; }
+    .layer-bottom { width: 130px; height: 42px; background: #f4a261; border-radius: 10px 10px 4px 4px; position: absolute; bottom: 12px; left: 15px; }
+    .layer-top { width: 100px; height: 36px; background: #f28482; border-radius: 10px 10px 0 0; position: absolute; bottom: 54px; left: 30px; }
+    .icing { width: 104px; height: 14px; background: #fff; border-radius: 10px; position: absolute; bottom: 78px; left: 28px; }
+    .candles { position: absolute; bottom: 90px; left: 50%; transform: translateX(-50%); display: flex; gap: 14px; }
+    .candle { width: 8px; height: 26px; background: repeating-linear-gradient(45deg, #fff, #fff 4px, #d4af37 4px, #d4af37 8px); border-radius: 3px; position: relative; }
     .flame {
-      width: 10px;
-      height: 15px;
-      background: radial-gradient(circle, #fff 10%, #ffbe0b 55%, #fb5607 95%);
-      border-radius: 50% 50% 35% 35%;
-      position: absolute;
-      top: -17px;
-      left: -1px;
-      animation: flicker 0.6s infinite alternate;
-      box-shadow: 0 0 12px #ffbe0b;
+      width: 10px; height: 15px; background: radial-gradient(circle, #fff 10%, #ffbe0b 55%, #fb5607 95%);
+      border-radius: 50% 50% 35% 35%; position: absolute; top: -17px; left: -1px;
+      animation: flicker 0.6s infinite alternate; box-shadow: 0 0 12px #ffbe0b;
     }
-    @keyframes flicker {
-      0% { transform: scale(1) rotate(-3deg); opacity: 0.95; }
-      100% { transform: scale(1.15) rotate(3deg); opacity: 1; }
-    }
-
-    .dedication {
-      font-size: 0.98rem;
-      line-height: 1.75;
-      color: #524343;
-      margin-bottom: 22px;
-      text-align: center;
-    }
-    .signature {
-      font-family: 'Great Vibes', cursive;
-      font-size: 1.9rem;
-      color: #b56576;
-      margin-top: 10px;
-    }
-
-    /* Botón música */
+    @keyframes flicker { 0% { transform: scale(1) rotate(-3deg); } 100% { transform: scale(1.15) rotate(3deg); } }
+    .dedication { font-size: 0.98rem; line-height: 1.75; color: #524343; margin-bottom: 22px; }
+    .signature { font-family: 'Great Vibes', cursive; font-size: 1.9rem; color: #b56576; margin-top: 10px; }
     .music-btn {
-      margin-top: 18px;
-      background: #f8edeb;
-      color: #b56576;
-      border: 1px solid #e8c2ca;
-      padding: 8px 18px;
-      border-radius: 20px;
-      font-size: 0.85rem;
-      cursor: pointer;
-      font-weight: 600;
+      margin-top: 18px; background: #f8edeb; color: #b56576; border: 1px solid #e8c2ca;
+      padding: 8px 18px; border-radius: 20px; font-size: 0.85rem; cursor: pointer; font-weight: 600;
     }
-
-    /* Globos flotantes */
     .balloon {
-      position: fixed;
-      bottom: -100px;
-      width: 42px;
-      height: 52px;
-      border-radius: 50%;
-      opacity: 0.85;
-      z-index: 2;
-      animation: floatUp linear infinite;
+      position: fixed; bottom: -100px; width: 42px; height: 52px; border-radius: 50%;
+      opacity: 0.85; z-index: 2; animation: floatUp linear infinite;
     }
-    .balloon::after {
-      content: "";
-      width: 2px;
-      height: 35px;
-      background: rgba(150, 150, 150, 0.5);
-      position: absolute;
-      bottom: -35px;
-      left: 50%;
-    }
-    @keyframes floatUp {
-      0% { transform: translateY(0) rotate(0deg); }
-      100% { transform: translateY(-120vh) rotate(12deg); }
-    }
-
-    /* Canvas para papelillos */
-    #confetti-canvas {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      pointer-events: none;
-      z-index: 1;
-    }
+    .balloon::after { content: ""; width: 2px; height: 35px; background: rgba(150,150,150,0.5); position: absolute; bottom: -35px; left: 50%; }
+    @keyframes floatUp { 0% { transform: translateY(0) rotate(0deg); } 100% { transform: translateY(-120vh) rotate(12deg); } }
+    #confetti-canvas { position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
   </style>
 </head>
 <body>
-
   <canvas id="confetti-canvas"></canvas>
 
-  <!-- 1. Sobre inicial -->
-  <div id="envelope-screen" onclick="openCard()">
+  <div id="envelope-screen">
     <div class="envelope-box">
       <div class="seal">💌</div>
       <h2>Para Isis Alondra</h2>
       <p>Tienes una carta especial por tus 17 años. Toca el sobre para abrir tu sorpresa ✨</p>
-      <button class="open-btn">Abrir Carta</button>
+      <button type="button" class="open-btn" id="btn-abrir">Abrir Carta</button>
     </div>
   </div>
 
-  <!-- 2. Carta abierta -->
   <div id="card-screen">
     <div class="badge-17">✨ MIS 17 AÑOS ✨</div>
     <h1>¡Feliz Cumpleaños,<br>Isis Alondra!</h1>
-
-    <!-- Pastel con velas -->
     <div class="cake-container">
       <div class="candles">
         <div class="candle"><div class="flame"></div></div>
@@ -287,60 +103,78 @@
       <div class="layer-bottom"></div>
       <div class="plate"></div>
     </div>
-
     <p class="dedication">
       Querida ahijada, verte crecer y convertirte en la maravillosa joven que eres hoy es uno de los mayores regalos de mi vida.<br><br>
       En tus <strong>17 años</strong>, deseo que nunca te falten motivos para sonreír, sueños grandes por conquistar y la certeza de que siempre estaré a tu lado para apoyarte, cuidarte y celebrar cada uno de tus logros.<br><br>
       ¡Que la vida te abrace siempre con luz y alegría!
     </p>
-
     <div class="signature">Con todo mi cariño, tu padrino ❤️</div>
-
-    <button class="music-btn" id="music-toggle" onclick="toggleMusic()">🔊 Pausar música</button>
+    <button type="button" class="music-btn" id="music-toggle">🔊 Pausar música</button>
   </div>
 
   <script>
-    let audioCtx = null;
-    let isPlaying = false;
-    let melodyTimeout = null;
-
-    // Notas de "Cumpleaños Feliz"
+    let audioCtx = null, isPlaying = false, melodyTimeout = null;
     const notes = [
-      { f: 261.63, d: 300 }, { f: 261.63, d: 300 }, { f: 293.66, d: 600 },
-      { f: 261.63, d: 600 }, { f: 349.23, d: 600 }, { f: 329.63, d: 1000 },
-      { f: 261.63, d: 300 }, { f: 261.63, d: 300 }, { f: 293.66, d: 600 },
-      { f: 261.63, d: 600 }, { f: 392.00, d: 600 }, { f: 349.23, d: 1000 },
-      { f: 261.63, d: 300 }, { f: 261.63, d: 300 }, { f: 523.25, d: 600 },
-      { f: 440.00, d: 600 }, { f: 349.23, d: 600 }, { f: 329.63, d: 600 },
-      { f: 293.66, d: 900 }, { f: 466.16, d: 300 }, { f: 466.16, d: 300 },
-      { f: 440.00, d: 600 }, { f: 349.23, d: 600 }, { f: 392.00, d: 600 },
-      { f: 349.23, d: 1100 }
+      {f:261.63,d:300},{f:261.63,d:300},{f:293.66,d:600},{f:261.63,d:600},{f:349.23,d:600},{f:329.63,d:1000},
+      {f:261.63,d:300},{f:261.63,d:300},{f:293.66,d:600},{f:261.63,d:600},{f:392.00,d:600},{f:349.23,d:1000},
+      {f:261.63,d:300},{f:261.63,d:300},{f:523.25,d:600},{f:440.00,d:600},{f:349.23,d:600},{f:329.63,d:600},{f:293.66,d:900},
+      {f:466.16,d:300},{f:466.16,d:300},{f:440.00,d:600},{f:349.23,d:600},{f:392.00,d:600},{f:349.23,d:1100}
     ];
 
-    function playMelody(index = 0) {
+    function playMelody(i = 0) {
       if (!isPlaying) return;
       if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-      const note = notes[index % notes.length];
-      const osc = audioCtx.createOscillator();
-      const gain = audioCtx.createGain();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      const n = notes[i % notes.length];
+      const osc = audioCtx.createOscillator(), gain = audioCtx.createGain();
       osc.type = 'sine';
-      osc.frequency.setValueAtTime(note.f, audioCtx.currentTime);
+      osc.frequency.setValueAtTime(n.f, audioCtx.currentTime);
       gain.gain.setValueAtTime(0.12, audioCtx.currentTime);
-      gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + note.d / 1000);
-      osc.connect(gain);
-      gain.connect(audioCtx.destination);
-      osc.start();
-      osc.stop(audioCtx.currentTime + note.d / 1000);
-
-      melodyTimeout = setTimeout(() => playMelody(index + 1), note.d + 60);
+      gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + n.d / 1000);
+      osc.connect(gain); gain.connect(audioCtx.destination);
+      osc.start(); osc.stop(audioCtx.currentTime + n.d / 1000);
+      melodyTimeout = setTimeout(() => playMelody(i + 1), n.d + 60);
     }
 
-    function toggleMusic() {
+    function openCard() {
+      document.getElementById('envelope-screen').style.display = 'none';
+      document.getElementById('card-screen').style.display = 'block';
+      isPlaying = true;
+      playMelody(0);
+      const colors = ['#f28482', '#f6bd60', '#84a59d', '#e5989b', '#d4af37'];
+      for (let i = 0; i < 14; i++) {
+        const b = document.createElement('div');
+        b.className = 'balloon';
+        b.style.left = Math.random() * 92 + 'vw';
+        b.style.background = colors[i % colors.length];
+        b.style.animationDuration = (6 + Math.random() * 6) + 's';
+        b.style.animationDelay = (Math.random() * 3) + 's';
+        document.body.appendChild(b);
+      }
+      const canvas = document.getElementById('confetti-canvas'), ctx = canvas.getContext('2d');
+      canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+      const pieces = Array.from({ length: 85 }, () => ({
+        x: Math.random() * canvas.width, y: Math.random() * canvas.height - canvas.height,
+        w: 8 + Math.random() * 6, h: 4 + Math.random() * 4,
+        color: ['#d4af37', '#f28482', '#f6bd60', '#b56576', '#a8dadc'][Math.floor(Math.random() * 5)],
+        speed: 1.5 + Math.random() * 2.5, angle: Math.random() * 360
+      }));
+      function update() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        pieces.forEach(p => {
+          p.y += p.speed; p.angle += 2;
+          if (p.y > canvas.height) p.y = -10;
+          ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.angle * Math.PI / 180);
+          ctx.fillStyle = p.color; ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h); ctx.restore();
+        });
+        requestAnimationFrame(update);
+      }
+      update();
+    }
+
+    document.getElementById('envelope-screen').addEventListener('click', openCard);
+    document.getElementById('music-toggle').addEventListener('click', () => {
       const btn = document.getElementById('music-toggle');
       if (isPlaying) {
-        isPlaying = false;
-        clearTimeout(melodyTimeout);
-        btn.textContent = '🔇 Activar música';
+        isPlaying = false; clearTimeout(melodyTimeout); btn.textContent = '🔇 Activar música';
       } else {
-        isPlaying = true;
-        
